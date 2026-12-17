@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-mongoose.connect('mongodb+srv://pintu870:LIL709VUQY0S1yhm@cluster0.inxx8yi.mongodb.net/?retryWrites=true&w=majority');
+mongoose.connect('mongodb://localhost:27017/app');
 
 const db = mongoose.connection;
 
